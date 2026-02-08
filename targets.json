@@ -1,0 +1,35 @@
+{
+  "local_maricopa_zones": [
+    {"name": "Old Town Scottsdale", "lat": 33.4936, "lon": -111.9261},
+    {"name": "ASU Tempe", "lat": 33.4242, "lon": -111.9281},
+    {"name": "Downtown Phoenix", "lat": 33.4484, "lon": -112.0740},
+    {"name": "Westgate Glendale", "lat": 33.5326, "lon": -112.2616},
+    {"name": "Chandler Downtown", "lat": 33.3062, "lon": -111.8413},
+    {"name": "Mesa Downtown", "lat": 33.4152, "lon": -111.8315},
+    {"name": "Desert Ridge", "lat": 33.6839, "lon": -111.9795},
+    {"name": "Buckeye", "lat": 33.3703, "lon": -112.5838},
+    {"name": "Queen Creek", "lat": 33.2487, "lon": -111.6343},
+    {"name": "Surprise", "lat": 33.6292, "lon": -112.3670},
+    {"name": "San Tan Valley", "lat": 33.1910, "lon": -111.5550}
+  ],
+  "global_affiliate_targets": [
+    "Austin, TX",
+    "Dallas, TX",
+    "Houston, TX",
+    "San Antonio, TX",
+    "Nashville, TN",
+    "Atlanta, GA",
+    "Tampa, FL",
+    "Orlando, FL",
+    "Denver, CO",
+    "Las Vegas, NV",
+    "Los Angeles, CA",
+    "Chicago, IL"
+  ],
+  "university_targets": [
+    "SEC",
+    "Big 12",
+    "PAC-12",
+    "Big Ten"
+  ]
+}
